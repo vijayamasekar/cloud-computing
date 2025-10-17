@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Delish Bites — Restaurant</title>
+  <!-- Link to the stylesheet (we'll create css/style.css next) -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ===== NAVBAR ===== -->
+  <header>
+    <nav class="navbar">
+      <div class="container nav-inner">
+        <a href="#home" class="logo">
+          <img src="logo.png" alt="Delish Bites logo" />
+        </a>
+
+        <!-- main navigation links -->
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#reserve" class="btn-reserve">Reserve</a></li>
+        </ul>
+
+        <!-- mobile hamburger button (JS toggles visibility) -->
+        <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section id="home" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1>Delish Bites</h1>
+        <p>Fresh flavors. Cozy vibes. Family-friendly.</p>
+        <a href="#reserve" class="btn-primary">Reserve a table</a>
+      </div>
+      <div class="hero-image">
+        <img src="image.jpg" alt="Delicious food on a table" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MENU (placeholder) ===== -->
+  <section id="menu" class="menu">
+    <div class="container">
+      <h2>Our Menu</h2>
+      <!-- later: add cards or a list of dishes here -->
+    </div>
+  </section>
+
+  <!-- ===== GALLERY ===== -->
+  <section id="gallery" class="gallery">
+    <div class="container">
+      <h2>Gallery</h2>
+      <div class="gallery-grid">
+        <img src="dish1.jpg" alt="Dish 1">
+        <img src="dish2.jpg" alt="Dish 2">
+        <img src="dinnig_area.jpeg" alt="Dining area">
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RESERVATION FORM ===== -->
+  <section id="reserve" class="reserve">
+    <div class="container">
+      <h2>Reserve a Table</h2>
+
+      <!-- static site: form posts to # (we'll handle client-side behavior with JS later) -->
+      <form id="reservation-form" action="#" method="post">
+        <div class="form-row">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" required placeholder="Your name" />
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required placeholder="you@example.com" />
+        </div>
+
+        <div class="form-row">
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="phone" placeholder="123-456-7890" />
+        </div>
+
+        <div class="form-row">
+          <label for="date">Date</label>
+          <input type="date" id="date" name="date" required />
+        </div>
+
+        <div class="form-row">
+          <label for="time">Time</label>
+          <input type="time" id="time" name="time" required />
+        </div>
+
+        <div class="form-row">
+          <label for="people">Party size</label>
+          <select id="people" name="people" required>
+            <option value="">Select</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5+</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label for="requests">Special requests</label>
+          <textarea id="requests" name="requests" rows="3" placeholder="Allergies, seating preference..."></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary">Request Reservation</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER / CONTACT ===== -->
+  <footer id="contact">
+    <div class="container">
+      <p>© 2025 Delish Bites • 123 Food Lane • (555) 123-4567</p>
+    </div>
+  </footer>
+
+  <!-- small JS (we'll create js/main.js next) -->
+  <script src="js/main.js"></script>
+</body>
+</html>
